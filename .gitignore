@@ -1,0 +1,7 @@
+config.json
+browser_profile/
+logs/
+__pycache__/
+*.pyc
+*.log
+output/

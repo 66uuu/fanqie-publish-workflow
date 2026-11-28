@@ -1,0 +1,76 @@
+{
+  "browser": {
+    "profile": "<WORK_DIR>/demo-serial/browser_profile",
+    "chrome": "<CHROME_PATH>",
+    "headless": true,
+    "viewport": { "width": 1440, "height": 1000 }
+  },
+  "defaults": {
+    "ai_claim": "yes",
+    "category": "悬疑惊悚",
+    "trial_ratio": 30
+  },
+  "long_books": {
+    "demo_serial": {
+      "name": "示例长篇·连载",
+      "book_id": "0000000000000000000",
+      "mode": "serial",
+      "work_dir": "<WORK_DIR>/demo-serial",
+      "chapters_file": "<WORK_DIR>/demo-serial/chapters.json",
+      "state_file": "<WORK_DIR>/demo-serial/schedule_state.json",
+      "lock_file": "<WORK_DIR>/demo-serial/runner.lock",
+      "cover": "",
+      "schedule": {
+        "slots": ["00:05", "00:15"],
+        "max_per_run": 2,
+        "buffer_days": 7
+      }
+    },
+    "demo_completed": {
+      "name": "示例长篇·完本",
+      "book_id": "0000000000000000000",
+      "mode": "completed",
+      "work_dir": "<WORK_DIR>/demo-completed",
+      "chapters_file": "<WORK_DIR>/demo-completed/chapters.json",
+      "state_file": "<WORK_DIR>/demo-completed/schedule_state.json",
+      "lock_file": "<WORK_DIR>/demo-completed/publisher.lock",
+      "cover": "<WORK_DIR>/demo-completed/cover.jpg",
+      "gender": "女频",
+      "intro_file": "",
+      "lead_names": ["示例角色A", "示例角色B"],
+      "tags": {
+        "主分类": ["双男主"],
+        "主题": ["现代言情", "虐恋情深"],
+        "角色": ["病娇"],
+        "情节": ["暗恋", "虐文"]
+      },
+      "content_tags": {
+        "情感": ["暗恋无果", "病态依赖"],
+        "情节": ["深情错付"]
+      },
+      "schedule": {
+        "slots": ["08:00", "20:00"],
+        "max_per_run": 2,
+        "buffer_days": 7
+      }
+    }
+  },
+  "short_stories": {
+    "demo_short_a": {
+      "title": "示例短篇 A",
+      "body_file": "<WORK_DIR>/demo-short/body.txt",
+      "cover": "<WORK_DIR>/demo-short/cover.png",
+      "category": "悬疑惊悚",
+      "ai": "yes",
+      "trial_ratio": 30
+    },
+    "demo_short_b": {
+      "title": "示例短篇 B",
+      "body_file": "<WORK_DIR>/demo-short-2/body.md",
+      "cover": "<WORK_DIR>/demo-short-2/cover.png",
+      "category": "悬疑惊悚",
+      "ai": "yes",
+      "trial_ratio": 30
+    }
+  }
+}
